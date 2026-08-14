@@ -21,7 +21,6 @@ import { BrochureModal } from './components/BrochureModal';
 import { LegalPageModal } from './components/LegalPageModal';
 import { StickyMobileCTA } from './components/StickyMobileCTA';
 import { LaunchOfferPopup } from './components/LaunchOfferPopup';
-import { QuickCallbackWidget } from './components/QuickCallbackWidget';
 
 export function App() {
   const [enquiryModalOpen, setEnquiryModalOpen] = useState<boolean>(false);
@@ -161,11 +160,6 @@ export function App() {
 
       {/* Pop Up Features */}
       <LaunchOfferPopup
-        onOpenEnquire={handleOpenEnquiry}
-        onOpenSiteVisit={handleOpenSiteVisit}
-      />
-
-      <QuickCallbackWidget
         onOpenEnquire={handleOpenEnquiry}
         onOpenSiteVisit={handleOpenSiteVisit}
       />
