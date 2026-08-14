@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DFB1" />
+      <stop offset="30%" stop-color="#D4B475" />
+      <stop offset="70%" stop-color="#B89B63" />
+      <stop offset="100%" stop-color="#8C703B" />
+    </linearGradient>
+  </defs>
+
+  <!-- M Architectural Emblem -->
+  <g transform="translate(90, 10)">
+    <!-- Left Thin Outer Vertical Bar -->
+    <rect x="0" y="30" width="4" height="120" fill="url(#goldGrad)" />
+    
+    <!-- Left Angled Chevron Roof to Center Notch -->
+    <polygon points="12,30 110,0 110,18 28,42 28,150 12,150" fill="url(#goldGrad)" />
+
+    <!-- Left Building Tower (Solid Fill) -->
+    <polygon points="38,52 98,28 98,150 38,150" fill="url(#goldGrad)" />
+
+    <!-- Right Building Tower (Solid Fill, Taller) -->
+    <polygon points="122,28 182,52 182,150 122,150" fill="url(#goldGrad)" />
+
+    <!-- Right Angled Chevron Roof from Center Notch -->
+    <polygon points="208,30 110,0 110,18 192,42 192,150 208,150" fill="url(#goldGrad)" />
+
+    <!-- Right Thin Outer Vertical Bar -->
+    <rect x="216" y="30" width="4" height="120" fill="url(#goldGrad)" />
+  </g>
+
+  <!-- Line 1: — METRO — -->
+  <g transform="translate(200, 215)">
+    <!-- Left Dash -->
+    <line x1="-120" y1="-8" x2="-80" y2="-8" stroke="url(#goldGrad)" stroke-width="2" />
+    <!-- Text METRO -->
+    <text x="0" y="0" text-anchor="middle" font-family="'Cormorant Garamond', 'Playfair Display', serif" font-size="30" font-weight="500" letter-spacing="10" fill="url(#goldGrad)">
+      METRO
+    </text>
+    <!-- Right Dash -->
+    <line x1="80" y1="-8" x2="120" y2="-8" stroke="url(#goldGrad)" stroke-width="2" />
+  </g>
+
+  <!-- Line 2: KINAARAA -->
+  <g transform="translate(200, 285)">
+    <text x="0" y="0" text-anchor="middle" font-family="'Cormorant Garamond', 'Playfair Display', serif" font-size="58" font-weight="400" letter-spacing="12" fill="url(#goldGrad)">
+      KINAARAA
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Metro Kinara",
+  "description": "Metro Kinara by Metro Group — Refined urban residences with 4-seasons storytelling, lush elevated podiums, and world-class amenities in Cuttack, Odisha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
