@@ -47,9 +47,9 @@ export const LaunchOfferPopup: React.FC<LaunchOfferPopupProps> = ({
             setIsVisible(true);
             setIsMinimized(false);
           }}
-          className="fixed bottom-24 right-4 sm:right-6 z-40 px-4 py-2.5 bg-[#263A2D] text-[#F5F3EE] border border-[#B89B63]/60 shadow-2xl flex items-center gap-2.5 text-xs font-mono tracking-widest uppercase hover:bg-[#B89B63] hover:text-[#222321] transition-all duration-300 group rounded-none"
+          className="fixed bottom-16 right-3 sm:bottom-24 sm:right-6 z-40 px-3.5 sm:px-4 py-2 sm:py-2.5 bg-[#263A2D] text-[#F5F3EE] border border-[#B89B63]/60 shadow-2xl flex items-center gap-2 text-[11px] sm:text-xs font-mono tracking-widest uppercase hover:bg-[#B89B63] hover:text-[#222321] transition-all duration-300 group rounded-none"
         >
-          <Gift className="w-4 h-4 text-[#B89B63] group-hover:text-[#222321] animate-bounce" />
+          <Gift className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#B89B63] group-hover:text-[#222321] animate-bounce" />
           <span className="font-semibold">LAUNCH BENEFIT</span>
           <span className="w-2 h-2 rounded-full bg-[#B89B63] animate-ping" />
         </button>
@@ -57,7 +57,7 @@ export const LaunchOfferPopup: React.FC<LaunchOfferPopupProps> = ({
 
       {/* Main Pop Up Modal Card */}
       {isVisible && (
-        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center sm:justify-end p-4 sm:p-6 lg:p-8 bg-[#222321]/60 backdrop-blur-sm animate-in fade-in duration-300">
+        <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center sm:justify-end p-3 pb-16 sm:p-6 lg:p-8 bg-[#222321]/60 backdrop-blur-sm animate-in fade-in duration-300">
           <div className="relative w-full max-w-md bg-[#222321] text-[#F5F3EE] border-2 border-[#B89B63] shadow-2xl overflow-hidden group">
             {/* Top Decorative Gold Accent Line */}
             <div className="h-1.5 w-full bg-gradient-to-r from-[#B89B63] via-[#F2DFB1] to-[#8C703B]" />

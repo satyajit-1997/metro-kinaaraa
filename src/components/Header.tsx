@@ -122,7 +122,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenEnquire, onOpenBrochure })
 
       {/* Mobile Drawer Overlay */}
       {mobileMenuOpen && (
-        <div className="lg:hidden fixed inset-0 top-[57px] bg-[#222321]/98 backdrop-blur-xl z-50 text-[#F5F3EE] flex flex-col justify-between p-6 animate-in fade-in duration-300 border-t border-[#B89B63]/20">
+        <div className="lg:hidden fixed inset-0 top-[57px] bg-[#222321]/98 backdrop-blur-xl z-50 text-[#F5F3EE] flex flex-col justify-between p-6 pb-20 overflow-y-auto max-h-[calc(100vh-57px)] animate-in fade-in duration-300 border-t border-[#B89B63]/20">
           <div className="space-y-5 pt-4">
             <p className="text-[10px] font-mono tracking-widest text-[#B89B63] uppercase border-b border-[#B7B3A8]/20 pb-2">
               NAVIGATION

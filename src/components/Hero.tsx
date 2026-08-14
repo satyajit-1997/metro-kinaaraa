@@ -123,61 +123,61 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquire, onOpenSiteVisit }) =>
       </div>
 
       {/* Main Hero Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 w-full flex flex-col justify-between min-h-screen">
-        <div className="my-auto max-w-3xl space-y-6">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-32 pb-24 sm:pb-20 w-full flex flex-col justify-between min-h-screen">
+        <div className="my-auto max-w-3xl space-y-5 sm:space-y-6">
           {/* Eyebrow & Brand Badge */}
-          <div className="flex flex-col items-start gap-3">
-            <div className="inline-flex items-center gap-3 px-3.5 py-1.5 bg-[#263A2D]/80 border border-[#B89B63]/40 backdrop-blur-md">
+          <div className="flex flex-col items-start gap-2.5 sm:gap-3">
+            <div className="inline-flex items-center gap-2.5 px-3 py-1.5 bg-[#263A2D]/80 border border-[#B89B63]/40 backdrop-blur-md">
               <span className="w-1.5 h-1.5 rounded-full bg-[#B89B63] animate-ping" />
-              <span className="text-[10px] sm:text-xs font-mono uppercase tracking-[0.3em] text-[#D8C9A8]">
+              <span className="text-[9px] sm:text-xs font-mono uppercase tracking-[0.25em] sm:tracking-[0.3em] text-[#D8C9A8]">
                 METRO GROUP PRESENTS
               </span>
             </div>
             
             {/* Logo Emblem Accent */}
-            <div className="pt-2">
-              <Logo variant="emblem" className="w-12 h-12 text-[#B89B63]" />
+            <div className="pt-1">
+              <Logo variant="emblem" className="w-10 h-10 sm:w-12 sm:h-12 text-[#B89B63]" />
             </div>
           </div>
 
           {/* Main Title */}
           <div className="space-y-1">
-            <h1 className="text-5xl sm:text-7xl lg:text-8xl font-serif tracking-[0.1em] text-[#F5F3EE] uppercase font-light leading-none">
+            <h1 className="text-4xl sm:text-7xl lg:text-8xl font-serif tracking-[0.08em] sm:tracking-[0.1em] text-[#F5F3EE] uppercase font-light leading-tight sm:leading-none">
               METRO <br />
               <span className="text-[#B89B63] font-normal italic">KINAARAA</span>
             </h1>
-            <p className="text-xs sm:text-sm font-mono tracking-[0.25em] text-[#B7B3A8] uppercase pt-2">
+            <p className="text-[11px] sm:text-sm font-mono tracking-[0.2em] sm:tracking-[0.25em] text-[#B7B3A8] uppercase pt-1">
               Patapur, Near Trisulia Square, Cuttack
             </p>
           </div>
 
           {/* Subtitle */}
-          <p className="text-base sm:text-xl font-light text-[#E9E5DC] leading-relaxed max-w-2xl pt-2">
+          <p className="text-sm sm:text-xl font-light text-[#E9E5DC] leading-relaxed max-w-2xl pt-1 sm:pt-2">
             A refined address where architecture, nature and everyday living come together in an elevated 4-seasons riverside sanctuary.
           </p>
 
           {/* Meta Badges */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-[#B7B3A8]/20 max-w-2xl">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 pt-4 border-t border-[#B7B3A8]/20 max-w-2xl">
             <div className="flex flex-col">
-              <span className="text-[10px] font-mono tracking-widest text-[#B7B3A8] uppercase">LAND AREA</span>
-              <span className="text-sm font-semibold text-[#F5F3EE] font-serif tracking-wider">{projectData.landArea}</span>
+              <span className="text-[9px] sm:text-[10px] font-mono tracking-widest text-[#B7B3A8] uppercase">LAND AREA</span>
+              <span className="text-xs sm:text-sm font-semibold text-[#F5F3EE] font-serif tracking-wider">{projectData.landArea}</span>
             </div>
             <div className="flex flex-col">
-              <span className="text-[10px] font-mono tracking-widest text-[#B7B3A8] uppercase">RESIDENCES</span>
-              <span className="text-sm font-semibold text-[#F5F3EE] font-serif tracking-wider">{projectData.totalUnits} Units</span>
+              <span className="text-[9px] sm:text-[10px] font-mono tracking-widest text-[#B7B3A8] uppercase">RESIDENCES</span>
+              <span className="text-xs sm:text-sm font-semibold text-[#F5F3EE] font-serif tracking-wider">{projectData.totalUnits} Units</span>
             </div>
             <div className="flex flex-col">
-              <span className="text-[10px] font-mono tracking-widest text-[#B7B3A8] uppercase">STRUCTURE</span>
-              <span className="text-sm font-semibold text-[#F5F3EE] font-serif tracking-wider">{projectData.structure}</span>
+              <span className="text-[9px] sm:text-[10px] font-mono tracking-widest text-[#B7B3A8] uppercase">STRUCTURE</span>
+              <span className="text-xs sm:text-sm font-semibold text-[#F5F3EE] font-serif tracking-wider">{projectData.structure}</span>
             </div>
             <div className="flex flex-col">
-              <span className="text-[10px] font-mono tracking-widest text-[#B7B3A8] uppercase">POSSESSION</span>
-              <span className="text-sm font-semibold text-[#B89B63] font-serif tracking-wider">25 FEB 2029</span>
+              <span className="text-[9px] sm:text-[10px] font-mono tracking-widest text-[#B7B3A8] uppercase">POSSESSION</span>
+              <span className="text-xs sm:text-sm font-semibold text-[#B89B63] font-serif tracking-wider">25 FEB 2029</span>
             </div>
           </div>
 
           {/* Action CTAs */}
-          <div className="flex flex-wrap items-center gap-4 pt-4">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-3 sm:pt-4">
             <button
               onClick={() => {
                 trackEvent('hero_cta_click', { button: 'explore' });
@@ -185,7 +185,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquire, onOpenSiteVisit }) =>
                 if (el) el.scrollIntoView({ behavior: 'smooth' });
               }}
               data-cursor="EXPLORE"
-              className="px-8 py-4 bg-[#B89B63] hover:bg-[#a38752] text-[#222321] text-xs font-mono font-semibold tracking-[0.25em] uppercase transition-all duration-300 shadow-xl"
+              className="w-full sm:w-auto px-7 py-3.5 sm:py-4 bg-[#B89B63] hover:bg-[#a38752] text-[#222321] text-xs font-mono font-semibold tracking-[0.2em] sm:tracking-[0.25em] uppercase transition-all duration-300 shadow-xl text-center"
             >
               EXPLORE METRO KINARA
             </button>
@@ -194,7 +194,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquire, onOpenSiteVisit }) =>
                 trackEvent('hero_cta_click', { button: 'book_site_visit' });
                 onOpenSiteVisit();
               }}
-              className="px-8 py-4 bg-transparent border border-[#F5F3EE]/40 hover:border-[#B89B63] text-[#F5F3EE] hover:text-[#B89B63] text-xs font-mono tracking-[0.25em] uppercase transition-all duration-300 backdrop-blur-sm"
+              className="w-full sm:w-auto px-7 py-3.5 sm:py-4 bg-transparent border border-[#F5F3EE]/40 hover:border-[#B89B63] text-[#F5F3EE] hover:text-[#B89B63] text-xs font-mono tracking-[0.2em] sm:tracking-[0.25em] uppercase transition-all duration-300 backdrop-blur-sm text-center"
             >
               BOOK A SITE VISIT
             </button>
@@ -202,9 +202,9 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquire, onOpenSiteVisit }) =>
         </div>
 
         {/* Scroll Indicator */}
-        <div className="pt-10 flex items-center justify-between border-t border-[#F5F3EE]/10 text-xs font-mono text-[#B7B3A8]">
+        <div className="pt-6 sm:pt-10 flex flex-col sm:flex-row items-start sm:items-center justify-between border-t border-[#F5F3EE]/10 text-[10px] sm:text-xs font-mono text-[#B7B3A8] gap-2">
           <div className="flex items-center gap-2">
-            <MapPin className="w-3.5 h-3.5 text-[#B89B63]" />
+            <MapPin className="w-3.5 h-3.5 text-[#B89B63] shrink-0" />
             <span>RERA REGISTRATION NO: {projectData.reraNo}</span>
           </div>
           <a

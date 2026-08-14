@@ -46,7 +46,7 @@ export const QuickCallbackWidget: React.FC<QuickCallbackWidgetProps> = ({
   };
 
   return (
-    <div className="fixed bottom-6 left-4 sm:left-6 z-40">
+    <div className="fixed bottom-16 left-3 sm:bottom-6 sm:left-6 z-40">
       {/* Floating Action Badge Button */}
       {!isOpen && (
         <div className="flex items-center gap-2">
